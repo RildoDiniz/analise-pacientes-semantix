@@ -1,0 +1,301 @@
+name,age,service,arrival_date,departure_date,satisfaction
+Paciente_001,43,Clínica Geral,2025-10-20,2025-10-22,7
+Paciente_002,46,Ortopedia,2025-07-18,2025-07-21,6
+Paciente_003,44,Clínica Geral,2025-05-07,2025-05-09,6
+Paciente_004,50,Pediatria,2025-10-22,2025-10-25,7
+Paciente_005,72,Cardiologia,2025-02-02,2025-02-06,6
+Paciente_006,18,Clínica Geral,2025-10-27,2025-11-02,5
+Paciente_007,44,Clínica Geral,2025-02-16,2025-02-25,3
+Paciente_008,51,Clínica Geral,2025-03-29,2025-04-02,6
+Paciente_009,53,Cardiologia,2025-09-07,2025-09-09,6
+Paciente_010,42,Ortopedia,2025-08-12,2025-08-14,5
+Paciente_011,20,Ortopedia,2025-10-22,2025-10-29,3
+Paciente_012,53,Clínica Geral,2025-08-16,2025-08-19,6
+Paciente_013,76,Pediatria,2025-07-13,2025-07-16,8
+Paciente_014,23,Clínica Geral,2025-04-16,2025-04-17,6
+Paciente_015,62,Ortopedia,2025-01-02,2025-01-10,5
+Paciente_016,43,Cardiologia,2025-02-07,2025-02-10,7
+Paciente_017,47,Pediatria,2025-04-01,2025-04-04,7
+Paciente_018,31,Cardiologia,2025-01-13,2025-01-19,4
+Paciente_019,43,Clínica Geral,2025-06-04,2025-06-12,6
+Paciente_020,69,Pediatria,2025-08-25,2025-08-26,9
+Paciente_021,57,Clínica Geral,2025-10-20,2025-10-24,6
+Paciente_022,76,Ortopedia,2025-05-29,2025-06-04,6
+Paciente_023,67,Clínica Geral,2025-09-24,2025-09-29,7
+Paciente_024,55,Clínica Geral,2025-10-27,2025-11-05,6
+Paciente_025,76,Clínica Geral,2025-09-19,2025-09-24,8
+Paciente_026,55,Cardiologia,2025-05-22,2025-05-24,5
+Paciente_027,61,Ortopedia,2025-04-09,2025-04-16,5
+Paciente_028,43,Cardiologia,2025-10-25,2025-10-31,5
+Paciente_029,49,Cardiologia,2025-03-15,2025-03-19,5
+Paciente_030,37,Pediatria,2025-05-06,2025-05-11,6
+Paciente_031,64,Pediatria,2025-01-23,2025-01-28,6
+Paciente_032,29,Clínica Geral,2025-08-30,2025-09-03,6
+Paciente_033,61,Ortopedia,2025-07-17,2025-07-22,4
+Paciente_034,45,Ortopedia,2025-01-26,2025-02-04,4
+Paciente_035,67,Ortopedia,2025-03-09,2025-03-13,5
+Paciente_036,60,Cardiologia,2025-06-18,2025-06-23,4
+Paciente_037,77,Cardiologia,2025-06-14,2025-06-19,6
+Paciente_038,60,Ortopedia,2025-09-01,2025-09-06,5
+Paciente_039,23,Cardiologia,2025-03-22,2025-03-26,6
+Paciente_040,47,Pediatria,2025-10-09,2025-10-13,9
+Paciente_041,29,Ortopedia,2025-05-16,2025-05-23,4
+Paciente_042,40,Clínica Geral,2025-09-08,2025-09-11,7
+Paciente_043,72,Pediatria,2025-03-14,2025-03-23,6
+Paciente_044,58,Ortopedia,2025-01-12,2025-01-17,4
+Paciente_045,37,Clínica Geral,2025-01-17,2025-01-21,7
+Paciente_046,32,Clínica Geral,2025-04-24,2025-04-29,5
+Paciente_047,49,Ortopedia,2025-10-17,2025-10-24,4
+Paciente_048,29,Cardiologia,2025-01-15,2025-01-19,5
+Paciente_049,37,Pediatria,2025-04-23,2025-05-01,6
+Paciente_050,53,Cardiologia,2025-02-03,2025-02-05,5
+Paciente_051,66,Cardiologia,2025-10-11,2025-10-14,6
+Paciente_052,58,Cardiologia,2025-07-25,2025-07-28,7
+Paciente_053,18,Clínica Geral,2025-08-20,2025-08-27,4
+Paciente_054,53,Pediatria,2025-08-05,2025-08-10,6
+Paciente_055,49,Pediatria,2025-07-19,2025-07-23,8
+Paciente_056,55,Clínica Geral,2025-08-24,2025-09-02,6
+Paciente_057,74,Ortopedia,2025-01-03,2025-01-11,4
+Paciente_058,18,Pediatria,2025-09-21,2025-09-25,5
+Paciente_059,39,Cardiologia,2025-08-13,2025-08-17,5
+Paciente_060,57,Cardiologia,2025-08-13,2025-08-18,5
+Paciente_061,23,Pediatria,2025-04-30,2025-05-04,8
+Paciente_062,72,Ortopedia,2025-09-01,2025-09-07,4
+Paciente_063,54,Pediatria,2025-04-27,2025-05-04,7
+Paciente_064,62,Clínica Geral,2025-01-15,2025-01-17,7
+Paciente_065,39,Pediatria,2025-10-03,2025-10-11,4
+Paciente_066,61,Pediatria,2025-03-13,2025-03-20,8
+Paciente_067,65,Pediatria,2025-01-31,2025-02-08,6
+Paciente_068,52,Ortopedia,2025-07-09,2025-07-13,5
+Paciente_069,52,Cardiologia,2025-03-13,2025-03-18,6
+Paciente_070,52,Ortopedia,2025-09-18,2025-09-24,6
+Paciente_071,34,Cardiologia,2025-05-15,2025-05-19,6
+Paciente_072,46,Ortopedia,2025-01-02,2025-01-07,3
+Paciente_073,46,Clínica Geral,2025-10-17,2025-10-22,5
+Paciente_074,54,Cardiologia,2025-06-06,2025-06-09,6
+Paciente_075,64,Cardiologia,2025-03-21,2025-03-30,4
+Paciente_076,31,Cardiologia,2025-07-25,2025-07-31,5
+Paciente_077,46,Cardiologia,2025-06-11,2025-06-18,6
+Paciente_078,72,Pediatria,2025-01-10,2025-01-17,8
+Paciente_079,36,Pediatria,2025-08-19,2025-08-22,7
+Paciente_080,35,Clínica Geral,2025-05-03,2025-05-05,5
+Paciente_081,51,Pediatria,2025-08-01,2025-08-04,7
+Paciente_082,62,Ortopedia,2025-09-30,2025-10-04,6
+Paciente_083,48,Clínica Geral,2025-07-05,2025-07-11,5
+Paciente_084,69,Cardiologia,2025-07-24,2025-07-31,6
+Paciente_085,62,Cardiologia,2025-03-19,2025-03-23,7
+Paciente_086,61,Cardiologia,2025-03-14,2025-03-16,6
+Paciente_087,57,Pediatria,2025-05-07,2025-05-12,4
+Paciente_088,85,Ortopedia,2025-09-17,2025-09-24,4
+Paciente_089,45,Cardiologia,2025-06-09,2025-06-14,7
+Paciente_090,18,Ortopedia,2025-04-16,2025-04-20,4
+Paciente_091,74,Cardiologia,2025-08-26,2025-08-29,4
+Paciente_092,41,Pediatria,2025-09-17,2025-09-23,8
+Paciente_093,50,Ortopedia,2025-10-02,2025-10-07,5
+Paciente_094,69,Ortopedia,2025-04-01,2025-04-03,7
+Paciente_095,22,Ortopedia,2025-08-04,2025-08-10,5
+Paciente_096,28,Pediatria,2025-06-29,2025-07-03,7
+Paciente_097,22,Ortopedia,2025-05-17,2025-05-21,5
+Paciente_098,35,Cardiologia,2025-05-01,2025-05-04,6
+Paciente_099,55,Cardiologia,2025-02-04,2025-02-08,8
+Paciente_100,56,Clínica Geral,2025-03-25,2025-03-28,7
+Paciente_101,52,Clínica Geral,2025-06-17,2025-06-23,4
+Paciente_102,25,Pediatria,2025-09-27,2025-09-29,8
+Paciente_103,18,Cardiologia,2025-09-21,2025-09-29,5
+Paciente_104,49,Clínica Geral,2025-02-27,2025-03-05,7
+Paciente_105,40,Clínica Geral,2025-07-26,2025-08-03,5
+Paciente_106,55,Pediatria,2025-01-26,2025-01-29,9
+Paciente_107,59,Ortopedia,2025-07-25,2025-08-02,5
+Paciente_108,50,Cardiologia,2025-04-14,2025-04-19,8
+Paciente_109,60,Cardiologia,2025-05-17,2025-05-22,5
+Paciente_110,52,Clínica Geral,2025-08-07,2025-08-09,6
+Paciente_111,56,Ortopedia,2025-05-10,2025-05-16,4
+Paciente_112,37,Cardiologia,2025-09-03,2025-09-08,5
+Paciente_113,45,Ortopedia,2025-06-12,2025-06-17,4
+Paciente_114,51,Pediatria,2025-10-31,2025-11-03,5
+Paciente_115,61,Cardiologia,2025-07-14,2025-07-17,6
+Paciente_116,42,Clínica Geral,2025-04-01,2025-04-04,7
+Paciente_117,56,Clínica Geral,2025-08-24,2025-08-30,5
+Paciente_118,44,Pediatria,2025-05-05,2025-05-13,8
+Paciente_119,46,Ortopedia,2025-06-12,2025-06-17,5
+Paciente_120,61,Pediatria,2025-02-11,2025-02-18,8
+Paciente_121,18,Pediatria,2025-02-06,2025-02-11,7
+Paciente_122,27,Pediatria,2025-06-24,2025-06-27,8
+Paciente_123,24,Cardiologia,2025-02-26,2025-03-03,5
+Paciente_124,18,Ortopedia,2025-10-31,2025-11-03,6
+Paciente_125,37,Cardiologia,2025-09-18,2025-09-21,6
+Paciente_126,60,Ortopedia,2025-08-02,2025-08-05,6
+Paciente_127,43,Ortopedia,2025-08-12,2025-08-18,5
+Paciente_128,51,Cardiologia,2025-06-30,2025-07-05,5
+Paciente_129,65,Cardiologia,2025-01-19,2025-01-24,6
+Paciente_130,69,Pediatria,2025-04-30,2025-05-03,10
+Paciente_131,47,Cardiologia,2025-05-31,2025-06-04,5
+Paciente_132,70,Clínica Geral,2025-10-06,2025-10-12,6
+Paciente_133,49,Pediatria,2025-03-08,2025-03-12,8
+Paciente_134,35,Ortopedia,2025-06-01,2025-06-05,6
+Paciente_135,38,Pediatria,2025-04-15,2025-04-25,6
+Paciente_136,24,Cardiologia,2025-02-10,2025-02-18,2
+Paciente_137,34,Clínica Geral,2025-02-01,2025-02-03,7
+Paciente_138,42,Ortopedia,2025-04-22,2025-04-27,3
+Paciente_139,61,Clínica Geral,2025-01-26,2025-01-30,8
+Paciente_140,76,Cardiologia,2025-01-21,2025-01-26,6
+Paciente_141,26,Ortopedia,2025-04-17,2025-04-19,6
+Paciente_142,54,Ortopedia,2025-03-03,2025-03-09,4
+Paciente_143,31,Clínica Geral,2025-06-18,2025-06-24,4
+Paciente_144,56,Pediatria,2025-01-06,2025-01-12,7
+Paciente_145,46,Ortopedia,2025-04-02,2025-04-07,5
+Paciente_146,19,Cardiologia,2025-05-18,2025-05-23,4
+Paciente_147,63,Ortopedia,2025-10-20,2025-10-24,5
+Paciente_148,38,Ortopedia,2025-07-12,2025-07-18,7
+Paciente_149,39,Ortopedia,2025-09-25,2025-09-29,6
+Paciente_150,31,Cardiologia,2025-04-15,2025-04-20,6
+Paciente_151,38,Clínica Geral,2025-05-17,2025-05-26,6
+Paciente_152,55,Clínica Geral,2025-05-08,2025-05-16,7
+Paciente_153,45,Cardiologia,2025-09-27,2025-10-01,5
+Paciente_154,53,Pediatria,2025-10-19,2025-10-24,5
+Paciente_155,54,Cardiologia,2025-10-20,2025-10-24,5
+Paciente_156,69,Pediatria,2025-08-17,2025-08-23,8
+Paciente_157,43,Cardiologia,2025-06-02,2025-06-06,5
+Paciente_158,24,Pediatria,2025-06-14,2025-06-18,7
+Paciente_159,65,Pediatria,2025-10-26,2025-11-03,6
+Paciente_160,43,Clínica Geral,2025-03-28,2025-04-01,7
+Paciente_161,66,Cardiologia,2025-04-16,2025-04-20,6
+Paciente_162,54,Clínica Geral,2025-09-30,2025-10-04,7
+Paciente_163,46,Cardiologia,2025-04-28,2025-05-10,4
+Paciente_164,54,Cardiologia,2025-03-13,2025-03-14,6
+Paciente_165,79,Pediatria,2025-06-20,2025-06-27,7
+Paciente_166,81,Ortopedia,2025-04-09,2025-04-17,4
+Paciente_167,49,Clínica Geral,2025-09-28,2025-10-04,4
+Paciente_168,51,Clínica Geral,2025-10-04,2025-10-07,6
+Paciente_169,65,Ortopedia,2025-04-04,2025-04-10,5
+Paciente_170,34,Clínica Geral,2025-06-10,2025-06-16,7
+Paciente_171,53,Cardiologia,2025-10-27,2025-10-31,7
+Paciente_172,48,Ortopedia,2025-08-14,2025-08-20,6
+Paciente_173,53,Cardiologia,2025-03-07,2025-03-10,5
+Paciente_174,35,Clínica Geral,2025-06-29,2025-07-03,6
+Paciente_175,23,Cardiologia,2025-07-08,2025-07-12,6
+Paciente_176,18,Cardiologia,2025-07-18,2025-07-22,7
+Paciente_177,30,Ortopedia,2025-01-08,2025-01-16,5
+Paciente_178,41,Clínica Geral,2025-04-02,2025-04-07,7
+Paciente_179,43,Clínica Geral,2025-09-17,2025-09-20,6
+Paciente_180,79,Pediatria,2025-03-15,2025-03-22,6
+Paciente_181,66,Clínica Geral,2025-04-02,2025-04-06,7
+Paciente_182,33,Clínica Geral,2025-04-09,2025-04-13,5
+Paciente_183,54,Ortopedia,2025-02-23,2025-02-27,5
+Paciente_184,41,Ortopedia,2025-02-17,2025-02-22,5
+Paciente_185,43,Clínica Geral,2025-04-16,2025-04-21,7
+Paciente_186,51,Pediatria,2025-09-23,2025-10-03,6
+Paciente_187,58,Ortopedia,2025-01-01,2025-01-04,3
+Paciente_188,43,Cardiologia,2025-03-28,2025-04-04,5
+Paciente_189,65,Pediatria,2025-01-19,2025-01-28,6
+Paciente_190,30,Cardiologia,2025-06-20,2025-06-25,5
+Paciente_191,48,Clínica Geral,2025-03-18,2025-03-26,5
+Paciente_192,90,Cardiologia,2025-08-29,2025-09-03,6
+Paciente_193,52,Cardiologia,2025-06-27,2025-07-02,6
+Paciente_194,71,Clínica Geral,2025-08-27,2025-08-30,5
+Paciente_195,49,Cardiologia,2025-07-13,2025-07-17,5
+Paciente_196,57,Cardiologia,2025-05-14,2025-05-20,6
+Paciente_197,47,Pediatria,2025-09-19,2025-09-23,7
+Paciente_198,45,Clínica Geral,2025-05-25,2025-06-03,3
+Paciente_199,36,Cardiologia,2025-10-16,2025-10-23,5
+Paciente_200,55,Ortopedia,2025-10-30,2025-11-03,6
+Paciente_201,34,Clínica Geral,2025-06-29,2025-07-01,6
+Paciente_202,59,Clínica Geral,2025-07-25,2025-07-28,5
+Paciente_203,65,Ortopedia,2025-03-19,2025-03-26,5
+Paciente_204,54,Cardiologia,2025-09-05,2025-09-11,4
+Paciente_205,43,Cardiologia,2025-07-24,2025-07-28,6
+Paciente_206,55,Cardiologia,2025-10-02,2025-10-07,5
+Paciente_207,43,Cardiologia,2025-03-23,2025-03-29,4
+Paciente_208,63,Pediatria,2025-08-28,2025-09-04,6
+Paciente_209,19,Cardiologia,2025-05-23,2025-05-28,5
+Paciente_210,43,Ortopedia,2025-02-26,2025-03-01,5
+Paciente_211,18,Pediatria,2025-02-22,2025-03-01,7
+Paciente_212,24,Pediatria,2025-06-20,2025-06-28,6
+Paciente_213,70,Cardiologia,2025-04-08,2025-04-16,6
+Paciente_214,62,Clínica Geral,2025-01-31,2025-02-03,7
+Paciente_215,36,Pediatria,2025-05-10,2025-05-14,6
+Paciente_216,24,Pediatria,2025-07-18,2025-07-22,6
+Paciente_217,18,Cardiologia,2025-04-07,2025-04-13,3
+Paciente_218,39,Cardiologia,2025-10-18,2025-10-26,5
+Paciente_219,87,Clínica Geral,2025-08-25,2025-09-03,5
+Paciente_220,55,Ortopedia,2025-06-05,2025-06-14,2
+Paciente_221,39,Ortopedia,2025-10-12,2025-10-18,4
+Paciente_222,55,Ortopedia,2025-05-12,2025-05-16,4
+Paciente_223,23,Pediatria,2025-02-12,2025-02-16,8
+Paciente_224,43,Clínica Geral,2025-01-11,2025-01-14,5
+Paciente_225,50,Cardiologia,2025-10-13,2025-10-17,4
+Paciente_226,47,Clínica Geral,2025-10-19,2025-10-21,8
+Paciente_227,61,Cardiologia,2025-08-13,2025-08-15,7
+Paciente_228,54,Pediatria,2025-02-01,2025-02-06,6
+Paciente_229,59,Pediatria,2025-03-31,2025-04-04,7
+Paciente_230,37,Cardiologia,2025-01-13,2025-01-17,6
+Paciente_231,62,Cardiologia,2025-01-16,2025-01-23,3
+Paciente_232,74,Ortopedia,2025-03-16,2025-03-20,4
+Paciente_233,32,Clínica Geral,2025-06-23,2025-06-26,6
+Paciente_234,34,Pediatria,2025-01-20,2025-01-27,8
+Paciente_235,69,Clínica Geral,2025-10-27,2025-10-31,6
+Paciente_236,45,Clínica Geral,2025-05-19,2025-05-23,6
+Paciente_237,70,Ortopedia,2025-03-22,2025-03-27,6
+Paciente_238,41,Clínica Geral,2025-06-06,2025-06-09,8
+Paciente_239,71,Cardiologia,2025-08-29,2025-09-06,4
+Paciente_240,50,Cardiologia,2025-04-06,2025-04-11,5
+Paciente_241,52,Clínica Geral,2025-01-15,2025-01-20,8
+Paciente_242,73,Clínica Geral,2025-01-16,2025-01-21,5
+Paciente_243,42,Cardiologia,2025-09-17,2025-09-22,6
+Paciente_244,33,Ortopedia,2025-02-03,2025-02-10,3
+Paciente_245,41,Pediatria,2025-07-13,2025-07-17,7
+Paciente_246,55,Clínica Geral,2025-04-27,2025-04-30,6
+Paciente_247,23,Pediatria,2025-08-25,2025-08-31,6
+Paciente_248,58,Ortopedia,2025-01-19,2025-01-26,4
+Paciente_249,39,Ortopedia,2025-09-30,2025-10-03,5
+Paciente_250,66,Ortopedia,2025-08-01,2025-08-03,7
+Paciente_251,18,Pediatria,2025-05-17,2025-05-21,7
+Paciente_252,35,Clínica Geral,2025-03-04,2025-03-06,6
+Paciente_253,21,Ortopedia,2025-10-25,2025-10-29,5
+Paciente_254,35,Cardiologia,2025-04-02,2025-04-03,5
+Paciente_255,52,Cardiologia,2025-05-30,2025-06-04,6
+Paciente_256,45,Pediatria,2025-04-30,2025-05-03,8
+Paciente_257,44,Clínica Geral,2025-03-12,2025-03-16,8
+Paciente_258,45,Cardiologia,2025-05-07,2025-05-10,5
+Paciente_259,51,Cardiologia,2025-02-16,2025-02-24,4
+Paciente_260,32,Pediatria,2025-01-01,2025-01-05,8
+Paciente_261,59,Cardiologia,2025-03-30,2025-04-01,7
+Paciente_262,59,Clínica Geral,2025-02-04,2025-02-11,5
+Paciente_263,54,Ortopedia,2025-05-07,2025-05-10,5
+Paciente_264,57,Cardiologia,2025-09-20,2025-09-24,6
+Paciente_265,53,Clínica Geral,2025-02-19,2025-02-26,5
+Paciente_266,81,Cardiologia,2025-01-01,2025-01-07,5
+Paciente_267,47,Cardiologia,2025-02-03,2025-02-05,6
+Paciente_268,43,Cardiologia,2025-06-04,2025-06-08,6
+Paciente_269,36,Cardiologia,2025-03-25,2025-03-30,5
+Paciente_270,31,Cardiologia,2025-05-29,2025-06-04,3
+Paciente_271,28,Cardiologia,2025-01-09,2025-01-12,4
+Paciente_272,34,Cardiologia,2025-04-12,2025-04-17,4
+Paciente_273,47,Cardiologia,2025-05-05,2025-05-11,4
+Paciente_274,53,Pediatria,2025-05-12,2025-05-17,7
+Paciente_275,49,Pediatria,2025-06-17,2025-06-20,6
+Paciente_276,36,Ortopedia,2025-08-26,2025-08-29,4
+Paciente_277,62,Ortopedia,2025-05-23,2025-05-25,5
+Paciente_278,60,Ortopedia,2025-09-13,2025-09-17,5
+Paciente_279,45,Clínica Geral,2025-06-11,2025-06-14,7
+Paciente_280,38,Clínica Geral,2025-03-21,2025-03-28,6
+Paciente_281,57,Cardiologia,2025-03-11,2025-03-21,4
+Paciente_282,51,Cardiologia,2025-04-09,2025-04-14,5
+Paciente_283,25,Cardiologia,2025-07-01,2025-07-07,4
+Paciente_284,47,Cardiologia,2025-03-15,2025-03-17,6
+Paciente_285,52,Pediatria,2025-10-05,2025-10-10,8
+Paciente_286,34,Ortopedia,2025-05-26,2025-05-31,4
+Paciente_287,51,Cardiologia,2025-09-20,2025-09-24,6
+Paciente_288,25,Ortopedia,2025-07-27,2025-08-01,3
+Paciente_289,69,Ortopedia,2025-04-12,2025-04-19,5
+Paciente_290,68,Cardiologia,2025-03-11,2025-03-16,6
+Paciente_291,44,Clínica Geral,2025-08-15,2025-08-19,6
+Paciente_292,54,Cardiologia,2025-04-11,2025-04-15,7
+Paciente_293,18,Clínica Geral,2025-03-17,2025-03-22,5
+Paciente_294,29,Cardiologia,2025-10-10,2025-10-15,5
+Paciente_295,43,Clínica Geral,2025-05-27,2025-06-03,5
+Paciente_296,31,Clínica Geral,2025-01-15,2025-01-20,6
+Paciente_297,59,Clínica Geral,2025-05-31,2025-06-05,6
+Paciente_298,80,Clínica Geral,2025-05-21,2025-05-24,7
+Paciente_299,29,Clínica Geral,2025-09-20,2025-09-24,7
+Paciente_300,35,Pediatria,2025-08-05,2025-08-11,8
