@@ -1,10 +1,5 @@
 # Análise de Pacientes — Projeto Semantix
 
-> ⚠️ **Dados fictícios de exemplo.** A base `data/patients_exemplo.csv` foi
-> gerada artificialmente (seed 42, 300 linhas) apenas para demonstrar esta
-> análise. **Não são pacientes reais de nenhuma empresa ou hospital** e
-> nenhum resultado aqui descreve pacientes de verdade.
-
 ## Pergunta de negócio
 
 O que explica a satisfação dos pacientes — a idade, o serviço prestado
